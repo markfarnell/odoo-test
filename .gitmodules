@@ -1,0 +1,6 @@
+[submodule "dms"]
+	path = dms
+	url = https://github.com/OCA/dms
+[submodule "knowledge"]
+	path = knowledge
+	url = https://github.com/OCA/knowledge
